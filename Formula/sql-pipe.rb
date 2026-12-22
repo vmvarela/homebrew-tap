@@ -1,34 +1,34 @@
 class SqlPipe < Formula
   desc "Read CSV from stdin, query with SQL, write CSV to stdout"
   homepage "https://github.com/vmvarela/sql-pipe"
-  version "0.29.0"
+  version "0.30.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vmvarela/sql-pipe/releases/download/v0.29.0/sql-pipe-aarch64-macos"
-      sha256 "e670c6e9c6efe9c39da22a4f5b14984c1e277a39710a1a3a8fa7344a3aa0acdd"
+      url "https://github.com/vmvarela/sql-pipe/releases/download/v0.30.0/sql-pipe-aarch64-macos"
+      sha256 "3e51e22ce922874726535a0842af4d3523e859228442cd75553926ce1d79ccfb"
     end
     on_intel do
-      url "https://github.com/vmvarela/sql-pipe/releases/download/v0.29.0/sql-pipe-x86_64-macos"
-      sha256 "c8c3e571e15f5b5e55b9885d668c60f727d7f7061de05e91a095f3a6ac94fbab"
+      url "https://github.com/vmvarela/sql-pipe/releases/download/v0.30.0/sql-pipe-x86_64-macos"
+      sha256 "18f65ecbb7e3707439f04a0e2b9a8682061d1a7411849489d7bd070b4ddfad9d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vmvarela/sql-pipe/releases/download/v0.29.0/sql-pipe-aarch64-linux"
-      sha256 "cc1f3fe3cd277a74bd5979ce264084ece9706298396309dc1516e1be49ab51b2"
+      url "https://github.com/vmvarela/sql-pipe/releases/download/v0.30.0/sql-pipe-aarch64-linux"
+      sha256 "e527c90d376455f5468555224d243d76ba25da00b1367105424bc27c96aa2bc3"
     end
     on_intel do
-      url "https://github.com/vmvarela/sql-pipe/releases/download/v0.29.0/sql-pipe-x86_64-linux"
-      sha256 "194f1e4181f840018cfd6279f387037f023f02acf5b997c0669cdf034a5c7573"
+      url "https://github.com/vmvarela/sql-pipe/releases/download/v0.30.0/sql-pipe-x86_64-linux"
+      sha256 "322d4363e80089c8afdb7d0494ae40ef89ffca4541a2e37e6f0a1a86a7f53eef"
     end
   end
 
   resource "man" do
-    url "https://github.com/vmvarela/sql-pipe/releases/download/v0.29.0/sql-pipe.1.gz"
-    sha256 "c4cc54f134a7ee781fd6ce5035fc41d8a6892b1b9c5101db15ef719df4b25e90"
+    url "https://github.com/vmvarela/sql-pipe/releases/download/v0.30.0/sql-pipe.1.gz"
+    sha256 "d0bc04889dad6643b586ee064de76f887d15216c5e4d3de0547d9a3e942c9466"
   end
 
   def install
